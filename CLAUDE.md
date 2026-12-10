@@ -19,10 +19,10 @@ Always go through the project binstubs (they pin the correct Bundler context):
 
 ### Multi-version testing (Appraisal)
 
-CI runs the suite against Rails 7.2 / 8.0 / 8.1 via `gemfiles/*.gemfile`, generated from `Appraisals`. To reproduce locally:
+CI runs the suite against Rails 8.1 via `gemfiles/*.gemfile`, generated from `Appraisals`. To reproduce locally:
 
 - `bin/appraisal install` — regenerate the gemfiles after editing `Appraisals`.
-- `BUNDLE_GEMFILE=gemfiles/rails_8.0.gemfile bin/rspec` — run against a specific Rails version.
+- `BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec` — run against a specific Rails version.
 
 The CI matrix is Rubies 3.2–4.0 × the three Rails gemfiles (`.github/workflows/ci.yml`).
 
